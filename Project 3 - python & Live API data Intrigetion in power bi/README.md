@@ -26,4 +26,4 @@ This project demonstrates integration of live API data using Python and visualiz
 2. Load generated CSV into Power BI
 3. Open .pbix file to view dashboard
 
-   [Project Link]()
+   [Project Link](https://www.linkedin.com/posts/vishal-tiwari-2036a3380_powerbi-python-dataanalytics-activity-7450902970680143872-_H4W?utm_source=share&utm_medium=member_desktop&rcm=ACoAAF4TB2MBLXslFKPplol3dHnUeGajOOkmetg)
